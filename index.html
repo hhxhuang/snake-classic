@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <div class="panel__header">
+          <div>
+            <p class="eyebrow">Classic Arcade</p>
+            <h1>Snake</h1>
+          </div>
+          <div class="scoreboard">
+            <div>
+              <span class="scoreboard__label">Score</span>
+              <strong id="score">0</strong>
+            </div>
+            <div>
+              <span class="scoreboard__label">Best</span>
+              <strong id="best-score">0</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="status-row">
+          <p id="status">Press any arrow key or WASD to start.</p>
+          <button id="restart-button" type="button">Restart</button>
+        </div>
+
+        <div
+          id="game-board"
+          class="board"
+          aria-label="Snake game board"
+          role="grid"
+        ></div>
+
+        <div class="controls">
+          <button class="control-button" data-direction="up" type="button" aria-label="Move up">
+            ↑
+          </button>
+          <div class="controls__middle">
+            <button class="control-button" data-direction="left" type="button" aria-label="Move left">
+              ←
+            </button>
+            <button class="control-button" data-action="pause" type="button">
+              Pause
+            </button>
+            <button class="control-button" data-direction="right" type="button" aria-label="Move right">
+              →
+            </button>
+          </div>
+          <button class="control-button" data-direction="down" type="button" aria-label="Move down">
+            ↓
+          </button>
+        </div>
+
+        <p class="help-text">
+          Use arrow keys or WASD to move. Press Space to pause or resume.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
